@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="334" viewBox="0 0 800 334" role="img" aria-label="Stories by source. Last 14 days, days counted in CET. 38 stories in total." font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<rect x="0.5" y="0.5" width="799" height="333" rx="8" fill="#fcfcfb" stroke="#0b0b0b" stroke-opacity="0.1"/>
+<text x="24" y="34" font-size="15" font-weight="600" fill="#0b0b0b">Stories by source</text>
+<text x="24" y="54" font-size="12" fill="#52514e">Last 14 days, days counted in CET. 38 stories in total.</text>
+<text x="171" y="95" font-size="12" text-anchor="end" fill="#52514e">TechCrunch</text>
+<path d="M183,84 H724 Q728,84 728,88 V94 Q728,98 724,98 H183 Z" fill="#2a78d6"/>
+<text x="736" y="95" font-size="12" font-weight="600" fill="#0b0b0b">13</text>
+<text x="171" y="125" font-size="12" text-anchor="end" fill="#52514e">The Verge</text>
+<path d="M183,114 H598.2 Q602.2,114 602.2,118 V124 Q602.2,128 598.2,128 H183 Z" fill="#2a78d6"/>
+<text x="610.2" y="125" font-size="12" font-weight="600" fill="#0b0b0b">10</text>
+<text x="171" y="155" font-size="12" text-anchor="end" fill="#52514e">Wired</text>
+<path d="M183,144 H430.5 Q434.5,144 434.5,148 V154 Q434.5,158 430.5,158 H183 Z" fill="#2a78d6"/>
+<text x="442.5" y="155" font-size="12" font-weight="600" fill="#0b0b0b">6</text>
+<text x="171" y="185" font-size="12" text-anchor="end" fill="#52514e">Ars Technica</text>
+<path d="M183,174 H304.8 Q308.8,174 308.8,178 V184 Q308.8,188 304.8,188 H183 Z" fill="#2a78d6"/>
+<text x="316.8" y="185" font-size="12" font-weight="600" fill="#0b0b0b">3</text>
+<text x="171" y="215" font-size="12" text-anchor="end" fill="#52514e">OpenAI</text>
+<path d="M183,204 H304.8 Q308.8,204 308.8,208 V214 Q308.8,218 304.8,218 H183 Z" fill="#2a78d6"/>
+<text x="316.8" y="215" font-size="12" font-weight="600" fill="#0b0b0b">3</text>
+<text x="171" y="245" font-size="12" text-anchor="end" fill="#52514e">Google AI Blog</text>
+<path d="M183,234 H220.9 Q224.9,234 224.9,238 V244 Q224.9,248 220.9,248 H183 Z" fill="#2a78d6"/>
+<text x="232.9" y="245" font-size="12" font-weight="600" fill="#0b0b0b">1</text>
+<text x="171" y="275" font-size="12" text-anchor="end" fill="#52514e">Hugging Face</text>
+<path d="M183,264 H220.9 Q224.9,264 224.9,268 V274 Q224.9,278 220.9,278 H183 Z" fill="#2a78d6"/>
+<text x="232.9" y="275" font-size="12" font-weight="600" fill="#0b0b0b">1</text>
+<text x="171" y="305" font-size="12" text-anchor="end" fill="#52514e">MIT Technology Review</text>
+<path d="M183,294 H220.9 Q224.9,294 224.9,298 V304 Q224.9,308 220.9,308 H183 Z" fill="#2a78d6"/>
+<text x="232.9" y="305" font-size="12" font-weight="600" fill="#0b0b0b">1</text>
+<line x1="183" y1="76" x2="183" y2="316" stroke="#c3c2b7" stroke-width="1"/>
+</svg>
