@@ -6,9 +6,14 @@
 - A new digest every 15–30 minutes, when there is something new.
 - Every story links to its original publisher. Only the headline and a short excerpt are quoted.
 
-**Latest:** [ai-news-2026-11-24](https://github.com/jacobdillgenger/ai-news-2026-11-24) · [All repositories](https://github.com/jacobdillgenger?tab=repositories)
+**Latest:** [ai-news-2026-11-27](https://github.com/jacobdillgenger/ai-news-2026-11-27) · [All repositories](https://github.com/jacobdillgenger?tab=repositories)
 
-**38** stories from **8** sources in the last 14 days.
+**106** stories from **8** sources in the last 14 days.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="charts/stories-per-day-dark.svg">
+  <img alt="Stories per day: column chart, the numbers are in the table below" src="charts/stories-per-day-light.svg" width="800">
+</picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="charts/stories-by-source-dark.svg">
@@ -20,21 +25,32 @@
 
 | Day | Stories |
 | --- | ---: |
-| [2026-11-24](https://github.com/jacobdillgenger/ai-news-2026-11-24) | 38 |
+| [2026-11-27](https://github.com/jacobdillgenger/ai-news-2026-11-27) | 3 |
+| [2026-11-26](https://github.com/jacobdillgenger/ai-news-2026-11-26) | 7 |
+| [2026-11-25](https://github.com/jacobdillgenger/ai-news-2026-11-25) | 24 |
+| [2026-11-24](https://github.com/jacobdillgenger/ai-news-2026-11-24) | 72 |
 
 | Source | Stories |
 | --- | ---: |
-| TechCrunch | 13 |
-| The Verge | 10 |
-| Wired | 6 |
-| Ars Technica | 3 |
-| OpenAI | 3 |
-| Google AI Blog | 1 |
-| Hugging Face | 1 |
-| MIT Technology Review | 1 |
+| TechCrunch | 37 |
+| The Verge | 21 |
+| Wired | 13 |
+| Ars Technica | 10 |
+| OpenAI | 9 |
+| Hugging Face | 8 |
+| MIT Technology Review | 3 |
+| Other | 5 |
 
 </details>
 
 ## Sources
 
-[TechCrunch](https://techcrunch.com) · [The Verge](https://www.theverge.com) · [MIT Technology Review](https://www.technologyreview.com) · [Ars Technica](https://arstechnica.com) · [Wired](https://www.wired.com) · [Google AI Blog](https://blog.google) · [OpenAI](https://openai.com) · [Hugging Face](https://huggingface.co)
+**English:** [TechCrunch](https://techcrunch.com) · [The Verge](https://www.theverge.com) · [MIT Technology Review](https://www.technologyreview.com) · [Ars Technica](https://arstechnica.com) · [Wired](https://www.wired.com) · [The Decoder](https://the-decoder.com) · [MarkTechPost](https://www.marktechpost.com) · [Unite.AI](https://www.unite.ai) · [Tech Xplore](https://techxplore.com) · [IEEE Spectrum](https://spectrum.ieee.org) · [MIT News](https://news.mit.edu) · [ScienceDaily](https://www.sciencedaily.com) · [OpenAI](https://openai.com) · [Google AI Blog](https://blog.google) · [Google DeepMind](https://deepmind.google) · [Google Research](https://research.google) · [Hugging Face](https://huggingface.co) · [The Guardian](https://www.theguardian.com) · [Hacker News](https://hnrss.org) · [SiliconANGLE](https://siliconangle.com) · [InfoQ](https://feed.infoq.com) · [ZDNET](https://www.zdnet.com) · [Futurism](https://futurism.com) · [Gizmodo](https://gizmodo.com) · [TechRadar](https://www.techradar.com) · [Tom's Hardware](https://www.tomshardware.com) · [Fast Company](https://www.fastcompany.com) · [NVIDIA Blog](https://blogs.nvidia.com) · [BBC Technology](https://feeds.bbci.co.uk) · [CNBC Technology](https://www.cnbc.com) · [Engadget](https://www.engadget.com) · [The Next Web](https://thenextweb.com) · [404 Media](https://www.404media.co) · [Analytics India Magazine](https://analyticsindiamag.com)
+
+**Deutsch:** [heise online](https://www.heise.de) · [The Decoder (DE)](https://the-decoder.de) · [t3n](https://t3n.de) · [DER SPIEGEL](https://www.spiegel.de) · [ZEIT ONLINE](https://newsfeed.zeit.de) · [netzpolitik.org](https://netzpolitik.org) · [Golem.de](https://rss.golem.de) · [ComputerBase](https://www.computerbase.de) · [DER STANDARD](https://www.derstandard.at)
+
+**Français:** [Le Monde](https://www.lemonde.fr) · [ActuIA](https://www.actuia.com)
+
+**Español:** [Xataka](https://www.xataka.com)
+
+**Русский:** [3DNews](https://3dnews.ru) · [iXBT](https://www.ixbt.com)
