@@ -6,9 +6,9 @@
 - A new digest every 15–30 minutes, when there is something new.
 - Every story links to its original publisher. Only the headline and a short excerpt are quoted.
 
-**Latest:** [ai-news-2026-11-29](https://github.com/jacobdillgenger/ai-news-2026-11-29) · [All repositories](https://github.com/jacobdillgenger?tab=repositories)
+**Latest:** [ai-news-2026-11-30](https://github.com/jacobdillgenger/ai-news-2026-11-30) · [All repositories](https://github.com/jacobdillgenger?tab=repositories)
 
-**616** stories from **8** sources in the last 14 days.
+**629** stories from **8** sources in the last 14 days.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="charts/stories-per-day-dark.svg">
@@ -25,7 +25,8 @@
 
 | Day | Stories |
 | --- | ---: |
-| [2026-11-29](https://github.com/jacobdillgenger/ai-news-2026-11-29) | 99 |
+| [2026-11-30](https://github.com/jacobdillgenger/ai-news-2026-11-30) | 7 |
+| [2026-11-29](https://github.com/jacobdillgenger/ai-news-2026-11-29) | 105 |
 | [2026-11-28](https://github.com/jacobdillgenger/ai-news-2026-11-28) | 125 |
 | [2026-11-27](https://github.com/jacobdillgenger/ai-news-2026-11-27) | 289 |
 | [2026-11-26](https://github.com/jacobdillgenger/ai-news-2026-11-26) | 7 |
@@ -35,13 +36,13 @@
 | Source | Stories |
 | --- | ---: |
 | iXBT | 117 |
-| TechCrunch | 41 |
-| Unite.AI | 40 |
-| t3n | 37 |
+| TechCrunch | 43 |
+| Unite.AI | 42 |
+| t3n | 38 |
 | heise online | 31 |
-| 3DNews | 25 |
+| 3DNews | 27 |
 | The Decoder | 24 |
-| Other | 301 |
+| Other | 307 |
 
 </details>
 
