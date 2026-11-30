@@ -8,7 +8,7 @@
 
 **Latest:** [ai-news-2026-11-30](https://github.com/jacobdillgenger/ai-news-2026-11-30) · [All repositories](https://github.com/jacobdillgenger?tab=repositories)
 
-**665** stories from **8** sources in the last 14 days.
+**755** stories from **8** sources in the last 14 days.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="charts/stories-per-day-dark.svg">
@@ -25,7 +25,7 @@
 
 | Day | Stories |
 | --- | ---: |
-| [2026-11-30](https://github.com/jacobdillgenger/ai-news-2026-11-30) | 43 |
+| [2026-11-30](https://github.com/jacobdillgenger/ai-news-2026-11-30) | 133 |
 | [2026-11-29](https://github.com/jacobdillgenger/ai-news-2026-11-29) | 105 |
 | [2026-11-28](https://github.com/jacobdillgenger/ai-news-2026-11-28) | 125 |
 | [2026-11-27](https://github.com/jacobdillgenger/ai-news-2026-11-27) | 289 |
@@ -35,14 +35,14 @@
 
 | Source | Stories |
 | --- | ---: |
-| iXBT | 124 |
-| Unite.AI | 50 |
-| TechCrunch | 43 |
-| t3n | 40 |
-| heise online | 34 |
-| 3DNews | 27 |
-| The Decoder | 24 |
-| Other | 323 |
+| iXBT | 128 |
+| Unite.AI | 69 |
+| TechCrunch | 46 |
+| heise online | 45 |
+| t3n | 44 |
+| 3DNews | 30 |
+| The Decoder | 27 |
+| Other | 366 |
 
 </details>
 
