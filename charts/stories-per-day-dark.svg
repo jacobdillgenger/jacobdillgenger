@@ -33,7 +33,7 @@
 <path d="M687.3,256 V124.8 Q687.3,120.8 691.3,120.8 H707.3 Q711.3,120.8 711.3,124.8 V256 Z" fill="#3987e5"/>
 <text x="699.3" y="114.8" font-size="11" font-weight="600" text-anchor="middle" fill="#f0efec">322</text>
 <text x="699.3" y="274" font-size="11" text-anchor="middle" fill="#898781">30</text>
-<path d="M738.4,256 V221.8 Q738.4,217.8 742.4,217.8 H758.4 Q762.4,217.8 762.4,221.8 V256 Z" fill="#3987e5"/>
-<text x="750.4" y="211.8" font-size="11" font-weight="600" text-anchor="middle" fill="#f0efec">91</text>
+<path d="M738.4,256 V153.7 Q738.4,149.7 742.4,149.7 H758.4 Q762.4,149.7 762.4,153.7 V256 Z" fill="#3987e5"/>
+<text x="750.4" y="143.7" font-size="11" font-weight="600" text-anchor="middle" fill="#f0efec">253</text>
 <text x="750.4" y="274" font-size="11" text-anchor="middle" fill="#898781">Dec 1</text>
 </svg>

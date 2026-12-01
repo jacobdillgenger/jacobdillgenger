@@ -1,30 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="334" viewBox="0 0 800 334" role="img" aria-label="Stories by source. Last 14 days, days counted in CET. 1035 stories in total." font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="334" viewBox="0 0 800 334" role="img" aria-label="Stories by source. Last 14 days, days counted in CET. 1197 stories in total." font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
 <rect x="0.5" y="0.5" width="799" height="333" rx="8" fill="#fcfcfb" stroke="#0b0b0b" stroke-opacity="0.1"/>
 <text x="24" y="34" font-size="15" font-weight="600" fill="#0b0b0b">Stories by source</text>
-<text x="24" y="54" font-size="12" fill="#52514e">Last 14 days, days counted in CET. 1035 stories in total.</text>
+<text x="24" y="54" font-size="12" fill="#52514e">Last 14 days, days counted in CET. 1197 stories in total.</text>
 <text x="108" y="95" font-size="12" text-anchor="end" fill="#52514e">Other</text>
 <path d="M120,84 H724 Q728,84 728,88 V94 Q728,98 724,98 H120 Z" fill="#2a78d6"/>
-<text x="736" y="95" font-size="12" font-weight="600" fill="#0b0b0b">509</text>
-<text x="108" y="125" font-size="12" text-anchor="end" fill="#52514e">iXBT</text>
-<path d="M120,114 H294 Q298,114 298,118 V124 Q298,128 294,128 H120 Z" fill="#2a78d6"/>
-<text x="306" y="125" font-size="12" font-weight="600" fill="#0b0b0b">149</text>
-<text x="108" y="155" font-size="12" text-anchor="end" fill="#52514e">Unite.AI</text>
-<path d="M120,144 H257 Q261,144 261,148 V154 Q261,158 257,158 H120 Z" fill="#2a78d6"/>
-<text x="269" y="155" font-size="12" font-weight="600" fill="#0b0b0b">118</text>
+<text x="736" y="95" font-size="12" font-weight="600" fill="#0b0b0b">590</text>
+<text x="108" y="125" font-size="12" text-anchor="end" fill="#52514e">Unite.AI</text>
+<path d="M120,114 H282.9 Q286.9,114 286.9,118 V124 Q286.9,128 282.9,128 H120 Z" fill="#2a78d6"/>
+<text x="294.9" y="125" font-size="12" font-weight="600" fill="#0b0b0b">162</text>
+<text x="108" y="155" font-size="12" text-anchor="end" fill="#52514e">iXBT</text>
+<path d="M120,144 H275.7 Q279.7,144 279.7,148 V154 Q279.7,158 275.7,158 H120 Z" fill="#2a78d6"/>
+<text x="287.7" y="155" font-size="12" font-weight="600" fill="#0b0b0b">155</text>
 <text x="108" y="185" font-size="12" text-anchor="end" fill="#52514e">heise online</text>
-<path d="M120,174 H190.1 Q194.1,174 194.1,178 V184 Q194.1,188 190.1,188 H120 Z" fill="#2a78d6"/>
-<text x="202.1" y="185" font-size="12" font-weight="600" fill="#0b0b0b">62</text>
+<path d="M120,174 H189.2 Q193.2,174 193.2,178 V184 Q193.2,188 189.2,188 H120 Z" fill="#2a78d6"/>
+<text x="201.2" y="185" font-size="12" font-weight="600" fill="#0b0b0b">71</text>
 <text x="108" y="215" font-size="12" text-anchor="end" fill="#52514e">TechCrunch</text>
-<path d="M120,204 H182.9 Q186.9,204 186.9,208 V214 Q186.9,218 182.9,218 H120 Z" fill="#2a78d6"/>
-<text x="194.9" y="215" font-size="12" font-weight="600" fill="#0b0b0b">56</text>
-<text x="108" y="245" font-size="12" text-anchor="end" fill="#52514e">3DNews</text>
-<path d="M120,234 H174.5 Q178.5,234 178.5,238 V244 Q178.5,248 174.5,248 H120 Z" fill="#2a78d6"/>
-<text x="186.5" y="245" font-size="12" font-weight="600" fill="#0b0b0b">49</text>
-<text x="108" y="275" font-size="12" text-anchor="end" fill="#52514e">t3n</text>
-<path d="M120,264 H174.5 Q178.5,264 178.5,268 V274 Q178.5,278 174.5,278 H120 Z" fill="#2a78d6"/>
-<text x="186.5" y="275" font-size="12" font-weight="600" fill="#0b0b0b">49</text>
-<text x="108" y="305" font-size="12" text-anchor="end" fill="#52514e">The Next Web</text>
-<path d="M120,294 H167.4 Q171.4,294 171.4,298 V304 Q171.4,308 167.4,308 H120 Z" fill="#2a78d6"/>
-<text x="179.4" y="305" font-size="12" font-weight="600" fill="#0b0b0b">43</text>
+<path d="M120,204 H176.8 Q180.8,204 180.8,208 V214 Q180.8,218 176.8,218 H120 Z" fill="#2a78d6"/>
+<text x="188.8" y="215" font-size="12" font-weight="600" fill="#0b0b0b">59</text>
+<text x="108" y="245" font-size="12" text-anchor="end" fill="#52514e">t3n</text>
+<path d="M120,234 H173.7 Q177.7,234 177.7,238 V244 Q177.7,248 173.7,248 H120 Z" fill="#2a78d6"/>
+<text x="185.7" y="245" font-size="12" font-weight="600" fill="#0b0b0b">56</text>
+<text x="108" y="275" font-size="12" text-anchor="end" fill="#52514e">The Next Web</text>
+<path d="M120,264 H170.6 Q174.6,264 174.6,268 V274 Q174.6,278 170.6,278 H120 Z" fill="#2a78d6"/>
+<text x="182.6" y="275" font-size="12" font-weight="600" fill="#0b0b0b">53</text>
+<text x="108" y="305" font-size="12" text-anchor="end" fill="#52514e">3DNews</text>
+<path d="M120,294 H168.6 Q172.6,294 172.6,298 V304 Q172.6,308 168.6,308 H120 Z" fill="#2a78d6"/>
+<text x="180.6" y="305" font-size="12" font-weight="600" fill="#0b0b0b">51</text>
 <line x1="120" y1="76" x2="120" y2="316" stroke="#c3c2b7" stroke-width="1"/>
 </svg>
