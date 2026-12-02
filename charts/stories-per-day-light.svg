@@ -10,27 +10,29 @@
 <text x="52" y="148" font-size="11" text-anchor="end" fill="#898781">400</text>
 <line x1="60" y1="88" x2="776" y2="88" stroke="#e1e0d9" stroke-width="1"/>
 <text x="52" y="92" font-size="11" text-anchor="end" fill="#898781">600</text>
-<text x="85.6" y="274" font-size="11" text-anchor="middle" fill="#898781">Nov 18</text>
-<text x="136.7" y="274" font-size="11" text-anchor="middle" fill="#898781">19</text>
-<text x="187.9" y="274" font-size="11" text-anchor="middle" fill="#898781">20</text>
-<text x="239" y="274" font-size="11" text-anchor="middle" fill="#898781">21</text>
-<text x="290.1" y="274" font-size="11" text-anchor="middle" fill="#898781">22</text>
-<text x="341.3" y="274" font-size="11" text-anchor="middle" fill="#898781">23</text>
-<path d="M380.4,256 V239.8 Q380.4,235.8 384.4,235.8 H400.4 Q404.4,235.8 404.4,239.8 V256 Z" fill="#2a78d6"/>
-<text x="392.4" y="274" font-size="11" text-anchor="middle" fill="#898781">24</text>
-<path d="M431.6,256 V253.3 Q431.6,249.3 435.6,249.3 H451.6 Q455.6,249.3 455.6,253.3 V256 Z" fill="#2a78d6"/>
-<text x="443.6" y="274" font-size="11" text-anchor="middle" fill="#898781">25</text>
-<path d="M482.7,256 V256 Q482.7,254 484.7,254 H504.8 Q506.7,254 506.7,256 V256 Z" fill="#2a78d6"/>
-<text x="494.7" y="274" font-size="11" text-anchor="middle" fill="#898781">26</text>
-<path d="M533.9,256 V179.1 Q533.9,175.1 537.9,175.1 H553.9 Q557.9,175.1 557.9,179.1 V256 Z" fill="#2a78d6"/>
-<text x="545.9" y="274" font-size="11" text-anchor="middle" fill="#898781">27</text>
-<path d="M585,256 V225 Q585,221 589,221 H605 Q609,221 609,225 V256 Z" fill="#2a78d6"/>
-<text x="597" y="274" font-size="11" text-anchor="middle" fill="#898781">28</text>
-<path d="M636.1,256 V230.6 Q636.1,226.6 640.1,226.6 H656.1 Q660.1,226.6 660.1,230.6 V256 Z" fill="#2a78d6"/>
-<text x="648.1" y="274" font-size="11" text-anchor="middle" fill="#898781">29</text>
-<path d="M687.3,256 V169.8 Q687.3,165.8 691.3,165.8 H707.3 Q711.3,165.8 711.3,169.8 V256 Z" fill="#2a78d6"/>
-<text x="699.3" y="274" font-size="11" text-anchor="middle" fill="#898781">30</text>
-<path d="M738.4,256 V138.5 Q738.4,134.5 742.4,134.5 H758.4 Q762.4,134.5 762.4,138.5 V256 Z" fill="#2a78d6"/>
-<text x="750.4" y="128.5" font-size="11" font-weight="600" text-anchor="middle" fill="#0b0b0b">434</text>
-<text x="750.4" y="274" font-size="11" text-anchor="middle" fill="#898781">Dec 1</text>
+<text x="85.6" y="274" font-size="11" text-anchor="middle" fill="#898781">Nov 19</text>
+<text x="136.7" y="274" font-size="11" text-anchor="middle" fill="#898781">20</text>
+<text x="187.9" y="274" font-size="11" text-anchor="middle" fill="#898781">21</text>
+<text x="239" y="274" font-size="11" text-anchor="middle" fill="#898781">22</text>
+<text x="290.1" y="274" font-size="11" text-anchor="middle" fill="#898781">23</text>
+<path d="M329.3,256 V239.8 Q329.3,235.8 333.3,235.8 H349.3 Q353.3,235.8 353.3,239.8 V256 Z" fill="#2a78d6"/>
+<text x="341.3" y="274" font-size="11" text-anchor="middle" fill="#898781">24</text>
+<path d="M380.4,256 V253.3 Q380.4,249.3 384.4,249.3 H400.4 Q404.4,249.3 404.4,253.3 V256 Z" fill="#2a78d6"/>
+<text x="392.4" y="274" font-size="11" text-anchor="middle" fill="#898781">25</text>
+<path d="M431.6,256 V256 Q431.6,254 433.5,254 H453.6 Q455.6,254 455.6,256 V256 Z" fill="#2a78d6"/>
+<text x="443.6" y="274" font-size="11" text-anchor="middle" fill="#898781">26</text>
+<path d="M482.7,256 V179.1 Q482.7,175.1 486.7,175.1 H502.7 Q506.7,175.1 506.7,179.1 V256 Z" fill="#2a78d6"/>
+<text x="494.7" y="274" font-size="11" text-anchor="middle" fill="#898781">27</text>
+<path d="M533.9,256 V225 Q533.9,221 537.9,221 H553.9 Q557.9,221 557.9,225 V256 Z" fill="#2a78d6"/>
+<text x="545.9" y="274" font-size="11" text-anchor="middle" fill="#898781">28</text>
+<path d="M585,256 V230.6 Q585,226.6 589,226.6 H605 Q609,226.6 609,230.6 V256 Z" fill="#2a78d6"/>
+<text x="597" y="274" font-size="11" text-anchor="middle" fill="#898781">29</text>
+<path d="M636.1,256 V169.8 Q636.1,165.8 640.1,165.8 H656.1 Q660.1,165.8 660.1,169.8 V256 Z" fill="#2a78d6"/>
+<text x="648.1" y="274" font-size="11" text-anchor="middle" fill="#898781">30</text>
+<path d="M687.3,256 V136 Q687.3,132 691.3,132 H707.3 Q711.3,132 711.3,136 V256 Z" fill="#2a78d6"/>
+<text x="699.3" y="126" font-size="11" font-weight="600" text-anchor="middle" fill="#0b0b0b">443</text>
+<text x="699.3" y="274" font-size="11" text-anchor="middle" fill="#898781">Dec 1</text>
+<path d="M738.4,256 V255.2 Q738.4,251.2 742.4,251.2 H758.4 Q762.4,251.2 762.4,255.2 V256 Z" fill="#2a78d6"/>
+<text x="750.4" y="245.2" font-size="11" font-weight="600" text-anchor="middle" fill="#0b0b0b">17</text>
+<text x="750.4" y="274" font-size="11" text-anchor="middle" fill="#898781">2</text>
 </svg>
