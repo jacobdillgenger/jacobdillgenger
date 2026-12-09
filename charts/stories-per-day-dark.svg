@@ -37,7 +37,7 @@
 <text x="648.1" y="274" font-size="11" text-anchor="middle" fill="#898781">7</text>
 <path d="M687.3,256 V152.8 Q687.3,148.8 691.3,148.8 H707.3 Q711.3,148.8 711.3,152.8 V256 Z" fill="#3987e5"/>
 <text x="699.3" y="274" font-size="11" text-anchor="middle" fill="#898781">8</text>
-<path d="M738.4,256 V193.9 Q738.4,189.9 742.4,189.9 H758.4 Q762.4,189.9 762.4,193.9 V256 Z" fill="#3987e5"/>
-<text x="750.4" y="183.9" font-size="11" font-weight="600" text-anchor="middle" fill="#f0efec">236</text>
+<path d="M738.4,256 V149.1 Q738.4,145.1 742.4,145.1 H758.4 Q762.4,145.1 762.4,149.1 V256 Z" fill="#3987e5"/>
+<text x="750.4" y="139.1" font-size="11" font-weight="600" text-anchor="middle" fill="#f0efec">396</text>
 <text x="750.4" y="274" font-size="11" text-anchor="middle" fill="#898781">9</text>
 </svg>
