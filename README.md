@@ -8,7 +8,7 @@
 
 **Latest:** [ai-news-2026-12-10](https://github.com/jacobdillgenger/ai-news-2026-12-10) · [All repositories](https://github.com/jacobdillgenger?tab=repositories)
 
-**3730** stories from **8** sources in the last 14 days.
+**3882** stories from **8** sources in the last 14 days.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="charts/stories-per-day-dark.svg">
@@ -25,7 +25,7 @@
 
 | Day | Stories |
 | --- | ---: |
-| [2026-12-10](https://github.com/jacobdillgenger/ai-news-2026-12-10) | 117 |
+| [2026-12-10](https://github.com/jacobdillgenger/ai-news-2026-12-10) | 269 |
 | [2026-12-09](https://github.com/jacobdillgenger/ai-news-2026-12-09) | 402 |
 | [2026-12-08](https://github.com/jacobdillgenger/ai-news-2026-12-08) | 383 |
 | [2026-12-07](https://github.com/jacobdillgenger/ai-news-2026-12-07) | 260 |
@@ -42,14 +42,14 @@
 
 | Source | Stories |
 | --- | ---: |
-| Unite.AI | 680 |
-| iXBT | 378 |
-| The Next Web | 219 |
-| heise online | 196 |
-| 3DNews | 181 |
-| Fast Company | 166 |
-| t3n | 140 |
-| Other | 1770 |
+| Unite.AI | 719 |
+| iXBT | 386 |
+| The Next Web | 234 |
+| heise online | 205 |
+| 3DNews | 185 |
+| Fast Company | 179 |
+| t3n | 144 |
+| Other | 1830 |
 
 </details>
 
