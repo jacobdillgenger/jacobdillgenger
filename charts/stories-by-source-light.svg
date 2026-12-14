@@ -1,30 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="334" viewBox="0 0 800 334" role="img" aria-label="Stories by source. Last 14 days, days counted in CET. 3719 stories in total." font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="334" viewBox="0 0 800 334" role="img" aria-label="Stories by source. Last 14 days, days counted in CET. 3769 stories in total." font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
 <rect x="0.5" y="0.5" width="799" height="333" rx="8" fill="#fcfcfb" stroke="#0b0b0b" stroke-opacity="0.1"/>
 <text x="24" y="34" font-size="15" font-weight="600" fill="#0b0b0b">Stories by source</text>
-<text x="24" y="54" font-size="12" fill="#52514e">Last 14 days, days counted in CET. 3719 stories in total.</text>
+<text x="24" y="54" font-size="12" fill="#52514e">Last 14 days, days counted in CET. 3769 stories in total.</text>
 <text x="108" y="95" font-size="12" text-anchor="end" fill="#52514e">Other</text>
 <path d="M120,84 H724 Q728,84 728,88 V94 Q728,98 724,98 H120 Z" fill="#2a78d6"/>
-<text x="736" y="95" font-size="12" font-weight="600" fill="#0b0b0b">1738</text>
+<text x="736" y="95" font-size="12" font-weight="600" fill="#0b0b0b">1753</text>
 <text x="108" y="125" font-size="12" text-anchor="end" fill="#52514e">Unite.AI</text>
-<path d="M120,114 H361.9 Q365.9,114 365.9,118 V124 Q365.9,128 361.9,128 H120 Z" fill="#2a78d6"/>
-<text x="373.9" y="125" font-size="12" font-weight="600" fill="#0b0b0b">703</text>
+<path d="M120,114 H364.3 Q368.3,114 368.3,118 V124 Q368.3,128 364.3,128 H120 Z" fill="#2a78d6"/>
+<text x="376.3" y="125" font-size="12" font-weight="600" fill="#0b0b0b">716</text>
 <text x="108" y="155" font-size="12" text-anchor="end" fill="#52514e">iXBT</text>
-<path d="M120,144 H246.5 Q250.5,144 250.5,148 V154 Q250.5,158 246.5,158 H120 Z" fill="#2a78d6"/>
-<text x="258.5" y="155" font-size="12" font-weight="600" fill="#0b0b0b">373</text>
+<path d="M120,144 H249.9 Q253.9,144 253.9,148 V154 Q253.9,158 249.9,158 H120 Z" fill="#2a78d6"/>
+<text x="261.9" y="155" font-size="12" font-weight="600" fill="#0b0b0b">386</text>
 <text x="108" y="185" font-size="12" text-anchor="end" fill="#52514e">The Next Web</text>
-<path d="M120,174 H200.7 Q204.7,174 204.7,178 V184 Q204.7,188 200.7,188 H120 Z" fill="#2a78d6"/>
-<text x="212.7" y="185" font-size="12" font-weight="600" fill="#0b0b0b">242</text>
+<path d="M120,174 H200.6 Q204.6,174 204.6,178 V184 Q204.6,188 200.6,188 H120 Z" fill="#2a78d6"/>
+<text x="212.6" y="185" font-size="12" font-weight="600" fill="#0b0b0b">244</text>
 <text x="108" y="215" font-size="12" text-anchor="end" fill="#52514e">Fast Company</text>
-<path d="M120,204 H184.9 Q188.9,204 188.9,208 V214 Q188.9,218 184.9,218 H120 Z" fill="#2a78d6"/>
-<text x="196.9" y="215" font-size="12" font-weight="600" fill="#0b0b0b">197</text>
+<path d="M120,204 H184.3 Q188.3,204 188.3,208 V214 Q188.3,218 184.3,218 H120 Z" fill="#2a78d6"/>
+<text x="196.3" y="215" font-size="12" font-weight="600" fill="#0b0b0b">197</text>
 <text x="108" y="245" font-size="12" text-anchor="end" fill="#52514e">3DNews</text>
-<path d="M120,234 H179.3 Q183.3,234 183.3,238 V244 Q183.3,248 179.3,248 H120 Z" fill="#2a78d6"/>
-<text x="191.3" y="245" font-size="12" font-weight="600" fill="#0b0b0b">181</text>
+<path d="M120,234 H179.1 Q183.1,234 183.1,238 V244 Q183.1,248 179.1,248 H120 Z" fill="#2a78d6"/>
+<text x="191.1" y="245" font-size="12" font-weight="600" fill="#0b0b0b">182</text>
 <text x="108" y="275" font-size="12" text-anchor="end" fill="#52514e">heise online</text>
-<path d="M120,264 H175.5 Q179.5,264 179.5,268 V274 Q179.5,278 175.5,278 H120 Z" fill="#2a78d6"/>
-<text x="187.5" y="275" font-size="12" font-weight="600" fill="#0b0b0b">170</text>
+<path d="M120,264 H176 Q180,264 180,268 V274 Q180,278 176,278 H120 Z" fill="#2a78d6"/>
+<text x="188" y="275" font-size="12" font-weight="600" fill="#0b0b0b">173</text>
 <text x="108" y="305" font-size="12" text-anchor="end" fill="#52514e">t3n</text>
-<path d="M120,294 H156.2 Q160.2,294 160.2,298 V304 Q160.2,308 156.2,308 H120 Z" fill="#2a78d6"/>
-<text x="168.2" y="305" font-size="12" font-weight="600" fill="#0b0b0b">115</text>
+<path d="M120,294 H156.9 Q160.9,294 160.9,298 V304 Q160.9,308 156.9,308 H120 Z" fill="#2a78d6"/>
+<text x="168.9" y="305" font-size="12" font-weight="600" fill="#0b0b0b">118</text>
 <line x1="120" y1="76" x2="120" y2="316" stroke="#c3c2b7" stroke-width="1"/>
 </svg>
